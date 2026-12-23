@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Morel European Balanced ESG Fund</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Suivi quotidien d'un fonds fictif européen, 80 % actions et 20 % obligations.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@700&family=Inter:wght@400;600&display=swap">
+<style>
+:root{--g:#00463c;--m:#4f9384;--l:#e6f5c8;--c:#ff6f59;--ink:#10201d;--mut:#53645f;--line:#d5dedb;--soft:#eef4f1}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:#fff;color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;line-height:1.1;margin:0}h1{font-size:clamp(28px,4.5vw,46px)}h2{font-size:clamp(23px,3vw,30px);margin-bottom:18px}h3{font-size:18px;margin-bottom:12px}
+.w{max-width:1160px;margin:auto;padding:0 max(4vw,16px)}header{background:var(--g);color:#fff;padding:30px 0 34px}header p{margin:8px 0 0;color:#d8e8e2;max-width:70ch}
+.f{display:inline-block;background:var(--l);color:var(--g);font-weight:600;font-size:14px;padding:4px 10px;border-radius:4px;margin-bottom:14px}
+.k{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px;margin-top:26px}.k div{border-top:2px solid var(--l);padding-top:8px;font-size:14px;color:#d8e8e2}.k b{display:block;white-space:nowrap;font:700 clamp(22px,2.7vw,30px)/1.15 "Inter Tight",Inter;color:#fff}
+nav{border-bottom:1px solid var(--line);position:sticky;top:0;background:#fff;z-index:2}nav .w{display:flex;gap:4px;overflow-x:auto}nav a{flex:none;padding:13px 12px;color:var(--mut);text-decoration:none;white-space:nowrap;font-weight:600;font-size:15px}nav a:hover{color:var(--g)}a:focus-visible{outline:3px solid var(--c)}
+section{padding:38px 0;scroll-margin-top:52px}section:nth-of-type(even){background:var(--soft)}.g2{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:34px}#rep{grid-template-columns:repeat(auto-fit,minmax(265px,1fr));gap:30px}#tra td:nth-child(2),#tra th:nth-child(2),#tra td:last-child,#tra th:last-child{text-align:left}#tra td:last-child,#tra th:last-child{padding-left:14px}
+svg{display:block;width:100%}.lg{display:flex;gap:20px;font-size:14px;margin-bottom:8px}.lg i{display:inline-block;width:18px;height:4px;vertical-align:middle;margin-right:6px}
+.b{display:grid;grid-template-columns:116px 1fr 58px;gap:10px;align-items:center;font-size:14px;margin:7px 0}.b i{display:block;height:13px;background:var(--g);border-radius:2px}.b b{text-align:right}
+.s{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px}th,td{padding:8px 10px 8px 0;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}th:first-child,td:first-child{text-align:left}thead th{color:var(--mut);font-weight:400;border-bottom:2px solid var(--g)}
+.n{color:#b3301b}.p{color:#0b6b4f}.a{border:1px solid var(--line);border-radius:6px;background:#fff;padding:13px 16px;margin:0 0 10px}.a.ordre,.a.these{border-color:var(--c)}.mut{color:var(--mut);font-size:14px}.r{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:18px;margin-bottom:28px}.r div{border-top:2px solid var(--g);padding-top:8px;font-size:14px;color:var(--mut)}.r b{display:block;font:700 26px/1.2 "Inter Tight",Inter;color:var(--ink)}
+li{margin:7px 0}footer{padding:26px 0 40px;font-size:14px;color:var(--mut)}
+</style></head><body>
+<header><div class="w"><span class="f">Fonds fictif, aucun argent réel</span><h1>Morel European Balanced ESG Fund</h1><p id="sous">Chargement des données.</p><div class="k" id="k"></div></div></header>
+<nav aria-label="Rubriques"><div class="w"><a href="#performance">Performance</a><a href="#composition">Composition</a><a href="#risque">Risque</a><a href="#rebalancement">Rebalancement</a><a href="#transactions">Transactions</a><a href="#methode">Méthode</a></div></nav>
+<main>
+<section id="performance"><div class="w"><h2>Performance</h2><div id="perf"></div></div></section>
+<section id="composition"><div class="w"><h2>Composition</h2><div class="g2" id="rep" style="margin-bottom:28px"></div><div class="s" id="pos"></div></div></section>
+<section id="risque"><div class="w"><h2>Risque</h2><div id="ris"></div></div></section>
+<section id="rebalancement"><div class="w"><h2>Rebalancement</h2><div id="reb"></div></div></section>
+<section id="transactions"><div class="w"><h2>Transactions</h2><div class="s" id="tra"></div></div></section>
+<section id="methode"><div class="w"><h2>Méthode et limites</h2><div class="g2"><div><h3>Règles</h3><ul>
+<li>80 % d'actions, dont la moitié liée à la transition énergétique, et 20 % d'obligations.</li>
+<li>Poids égaux dans chaque poche d'actions. 8 % au maximum par action et 30 % par secteur.</li>
+<li>Sont exclus le charbon thermique, l'armement controversé et le tabac.</li>
+<li>Achats au cours de clôture du 23 décembre 2026, en actions entières, avec 0,10 % de frais.</li>
+<li>Retour à 80/20 si les actions sortent de la fourchette 75 à 85 %.</li>
+<li>Dividendes ajoutés au cash après une retenue simplifiée de 15 % hors de France (hypothèse).</li>
+<li>Benchmark : 80 % STOXX Europe 600 et 20 % Bloomberg Euro Aggregate, mesurés avec des ETF, remis à 80/20 chaque mois.</li></ul></div>
+<div><h3>Limites</h3><ul><li>Neuf mois sont trop courts pour conclure sur la performance.</li><li>Les données ESG gratuites sont partielles et parfois anciennes.</li><li>Avec 14 actions, le risque propre à chaque titre reste élevé.</li><li>Le benchmark contient des titres hors zone euro que le fonds ne peut pas détenir.</li><li>Les cours viennent de Yahoo Finance et peuvent contenir des erreurs.</li></ul></div></div></div></section>
+</main><footer><div class="w"><p id="pied"></p><p>Projet personnel de méthode. Ce site ne donne aucun conseil d'investissement.</p></div></footer>
+<script>{
+const $=i=>document.getElementById(i),E=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+const N=(v,d=0)=>v==null?'n.d.':v.toLocaleString('fr-FR',{minimumFractionDigits:d,maximumFractionDigits:d}),P=(v,d=2)=>v==null?'n.d.':N(v*100,d)+'\u00a0%',S=(v,d=2)=>v==null?'n.d.':(v>=.00005?'+':'')+P(Math.abs(v)<.00005?0:v,d),C=v=>v<0?'n':'p';
+const J=(s,o={day:'numeric',month:'long',year:'numeric'})=>{const[a,m,j]=s.split('-').map(Number);return new Date(a,m-1,j).toLocaleDateString('fr-FR',o)};
+const bars=(t,o)=>{const e=Object.entries(o).sort((a,b)=>b[1]-a[1]),x=e[0]?.[1]||1;return `<div><h3>${t}</h3>${e.map(([n,v])=>`<div class="b"><span>${E(n)}</span><i style="width:${v/x*100}%"></i><b>${P(v,1)}</b></div>`).join('')}</div>`};
+const grp=(l,k,w)=>l.reduce((o,e)=>(o[e[k]]=(o[e[k]]||0)+e[w],o),{});
+function courbe(el,series,h,fmt){const W=Math.max(el.clientWidth,300),v=series.flatMap(s=>s.v.filter(x=>x!=null)),n=series[0].v.length;let a=Math.min(...v),b=Math.max(...v);const m=(b-a)*.12||Math.abs(b)*.01||.01;a-=m;b+=m;if(series[0].z)b=Math.max(0,b-m);
+ const L=58,X=i=>L+(n>1?i/(n-1):.5)*(W-L-12),Y=y=>10+(b-y)/(b-a)*(h-40);let g='';for(let i=0;i<=4;i++){const y=a+(b-a)*i/4;g+=`<line x1="${L}" x2="${W-12}" y1="${Y(y)}" y2="${Y(y)}" stroke="#d5dedb"/><text x="${L-8}" y="${Y(y)+4}" text-anchor="end">${fmt(y)}</text>`}
+ const k=n<2?[0]:W<560?[0,n-1]:[0,Math.round((n-1)/2),n-1];[...new Set(k)].forEach(i=>g+=`<text x="${X(i)}" y="${h-8}" text-anchor="${n<2?'middle':i==0?'start':i==n-1?'end':'middle'}">${J(series[0].d[i],{day:'numeric',month:'short',year:'2-digit'})}</text>`);
+ series.forEach(s=>{const p=s.v.map((y,i)=>y==null?null:[X(i),Y(y)]).filter(Boolean);g+=n<2?p.map(q=>`<circle cx="${q[0]}" cy="${q[1]}" r="5" fill="${s.c}"/>`).join(''):`<polyline points="${p.map(q=>q.join()).join(' ')}" fill="none" stroke="${s.c}" stroke-width="2.5" stroke-linejoin="round"/>`});
+ el.innerHTML=`<svg viewBox="0 0 ${W} ${h}" height="${h}" role="img" aria-label="${el.dataset.l}" font-size="13" fill="#53645f">${g}</svg>`}
+fetch('data.json?'+Date.now()).then(r=>{if(!r.ok)throw 0;return r.json()}).then(D=>{
+ $('pied').textContent='Dernière mise à jour : '+D.mise_a_jour+' (heure de Paris).';
+ const msg=D.messages.map(m=>`<p class="a these">${E(m)}</p>`).join('');
+ if(!D.lance){
+  $('sous').textContent='Lancement prévu le '+J(D.fonds.lancement)+', au cours de clôture.';
+  $('k').innerHTML=[[N(D.fonds.capital/1e6)+' M€','capital de départ'],[D.composition.filter(e=>e.poche!='Obligations').length,'actions'],[D.composition.filter(e=>e.poche=='Obligations').length,'ETF obligataires'],[J(D.fonds.echeance,{day:'numeric',month:'short',year:'numeric'}),'échéance']].map(([a,b])=>`<div><b>${a}</b>${b}</div>`).join('');
+  $('perf').innerHTML='<p>La première valeur du fonds sera affichée après le lancement.</p>';$('ris').innerHTML=$('tra').innerHTML='<p>Disponible après le lancement.</p>';$('reb').innerHTML='<p>Les règles seront contrôlées après le lancement.</p>';
+  $('rep').innerHTML=bars('Par poche',grp(D.composition,'poche','poids'))+bars('Par secteur',grp(D.composition,'secteur','poids'))+bars('Par pays',grp(D.composition,'pays','poids'));
+  $('pos').innerHTML=`<table><thead><tr><th>Titre</th><th>Poche</th><th>Secteur</th><th>Poids cible</th></tr></thead><tbody>${D.composition.map(e=>`<tr><td>${E(e.nom)}</td><td>${E(e.poche)}</td><td>${E(e.secteur)}</td><td>${P(e.poids)}</td></tr>`).join('')}</tbody></table>`;return}
+ $('sous').textContent='Valeur du fonds à la clôture du '+J(D.date_nav)+'.';
+ $('k').innerHTML=[[N(D.nav)+'\u00a0€','valeur du fonds'],[S(D.perf),'depuis le lancement'],[S(D.perf_jour),'sur la dernière séance'],[S(D.perf_benchmark),'benchmark'],[D.perf_benchmark==null?'n.d.':S(D.perf-D.perf_benchmark),'écart avec le benchmark']].map(([a,b])=>`<div><b>${a}</b>${b}</div>`).join('');
+ const H=D.historique,d=H.map(e=>e.date);
+ $('perf').innerHTML=msg+'<div class="lg"><span><i style="background:#00463c"></i>Fonds</span><span><i style="background:#ff6f59"></i>Benchmark</span></div><div id="c1" data-l="Fonds et benchmark, base 100"></div><p class="mut">Base 100 au lancement. Le fonds commence juste sous 100 à cause des frais d\'achat.</p>';
+ const A=D.positions;A.push({nom:'Cash',poche:'Cash',secteur:'Cash',pays:'Cash',poids:D.cash/D.nav,cible:0,valeur:D.cash});
+ $('rep').innerHTML=bars('Par poche',grp(A,'poche','poids'))+bars('Par secteur',grp(A,'secteur','poids'))+bars('Par pays',grp(A,'pays','poids'));
+ $('pos').innerHTML=`<table><thead><tr><th>Titre</th><th>Quantité</th><th>Achat</th><th>Cours</th><th>Valeur</th><th>Poids</th><th>Cible</th><th>Performance</th></tr></thead><tbody>${A.map(e=>`<tr><td>${E(e.nom)}</td><td>${e.quantite?N(e.quantite):''}</td><td>${e.prix_achat?N(e.prix_achat,2)+' €':''}</td><td>${e.cours?N(e.cours,2)+' €':''}</td><td>${N(e.valeur)} €</td><td>${P(e.poids)}</td><td>${P(e.cible)}</td><td class="${C(e.perf)}">${e.cours?S(e.perf):''}</td></tr>`).join('')}</tbody></table>`;
+ const R=D.risque,w=R.volatilite==null?`<p class="a">Volatilité, Sharpe et tracking error seront calculés à partir de ${R.minimum} séances. Il y en a ${R.seances} pour le moment.</p>`:'';
+ $('ris').innerHTML=w+`<div class="r">${[[P(R.drawdown_max),'pire baisse depuis un sommet'],[P(R.drawdown),'baisse actuelle depuis le sommet'],[P(R.volatilite,1),'volatilité annuelle'],[P(R.volatilite_benchmark,1),'volatilité du benchmark'],[N(R.sharpe,2),'ratio de Sharpe'],[P(R.tracking_error,1),'tracking error']].map(([a,b])=>`<div><b>${a}</b>${b}</div>`).join('')}</div><h3>Baisse depuis le plus haut</h3><div id="c2" data-l="Drawdown du fonds"></div><p class="mut">Taux sans risque : ${N(D.fonds.taux_sans_risque_pct,2)} % (${E(D.fonds.taux_sans_risque_source)}).</p>`;
+ const act=A.filter(e=>!['Obligations','Cash'].includes(e.poche)).reduce((s,e)=>s+e.poids,0);
+ $('reb').innerHTML=`<p>Les actions pèsent <b>${P(act,1)}</b> du fonds. La fourchette autorisée va de ${D.fonds.bande_actions_pct[0]} à ${D.fonds.bande_actions_pct[1]} %.</p>`+(D.alertes.length?D.alertes.map(a=>`<p class="a ${a.niveau}">${E(a.texte)}</p>`).join(''):'<p class="a">Aucune alerte : toutes les règles sont respectées.</p>')+(D.ordres.length?`<h3 style="margin-top:22px">Ordres proposés, à valider</h3><div class="s"><table><thead><tr><th>Titre</th><th>Sens</th><th>Quantité</th><th>Montant</th></tr></thead><tbody>${D.ordres.map(o=>`<tr><td>${E(o.nom)}</td><td>${E(o.sens)}</td><td>${N(o.quantite)}</td><td>${N(o.montant)} €</td></tr>`).join('')}</tbody></table></div>`:'');
+ $('tra').innerHTML=`<table><thead><tr><th>Date</th><th>Titre</th><th>Sens</th><th>Quantité</th><th>Prix</th><th>Frais</th><th>Motif</th></tr></thead><tbody>${[...D.transactions].reverse().map(o=>`<tr><td>${J(o.date,{day:'2-digit',month:'2-digit',year:'numeric'})}</td><td>${E(o.nom)}</td><td>${E(o.sens)}</td><td>${N(o.quantite)}</td><td>${o.prix==null?'en attente':N(o.prix,2)+' €'}</td><td>${o.frais==null?'':N(o.frais,2)+' €'}</td><td>${E(o.motif)}</td></tr>`).join('')}</tbody></table>`;
+ const dessine=()=>{courbe($('c1'),[{v:H.map(e=>e.bench),d,c:'#ff6f59'},{v:H.map(e=>e.fonds),d,c:'#00463c'}],330,y=>N(y,2));courbe($('c2'),[{v:H.map(e=>e.dd),d,c:'#00463c',z:1}],210,y=>P(y,1))};dessine();addEventListener('resize',dessine);
+}).catch(()=>{$('sous').textContent='Les données ne sont pas disponibles pour le moment.'});
+}</script></body></html>

@@ -1,0 +1,20 @@
+{
+  "nom": "Morel European Balanced ESG Fund",
+  "capital": 10000000,
+  "lancement": "2026-12-23",
+  "echeance": "2027-09-23",
+  "frais_pct": 0.10,
+  "taux_sans_risque_pct": 2.45,
+  "taux_sans_risque_source": "€STR du 18 décembre 2026",
+  "cible_actions_pct": 80,
+  "bande_actions_pct": [75, 85],
+  "max_ligne_pct": 8,
+  "max_secteur_pct": 30,
+  "alerte_perte_pct": -15,
+  "retenue_dividendes_pct": {"France": 0, "autres": 15},
+  "benchmark": [
+    {"ticker": "MEUD.PA", "nom": "STOXX Europe 600 (ETF Amundi)", "poids": 80},
+    {"ticker": "SYBA.DE", "nom": "Bloomberg Euro Aggregate (ETF State Street)", "poids": 20}
+  ],
+  "benchmark_rebalancement": "mensuel"
+}

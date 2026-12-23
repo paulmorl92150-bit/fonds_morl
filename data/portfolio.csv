@@ -1,0 +1,17 @@
+nom,ticker,poche,secteur,pays,poids
+Schneider Electric,SU.PA,Transition,Industrie,France,1/20
+Prysmian,PRY.MI,Transition,Industrie,Italie,1/20
+Siemens Energy,ENR.DE,Transition,Industrie,Allemagne,1/20
+ASML,ASML.AS,Transition,Technologie,Pays-Bas,1/20
+Infineon,IFX.DE,Transition,Technologie,Allemagne,1/20
+E.ON,EOAN.DE,Transition,Utilities,Allemagne,1/20
+Neste,NESTE.HE,Transition,Énergie,Finlande,1/20
+Technip Energies,TE.PA,Transition,Énergie,France,1/20
+SAP,SAP.DE,Généraliste,Technologie,Allemagne,1/15
+Sanofi,SAN.PA,Généraliste,Santé,France,1/15
+UCB,UCB.BR,Généraliste,Santé,Belgique,1/15
+Allianz,ALV.DE,Généraliste,Finance,Allemagne,1/15
+AXA,CS.PA,Généraliste,Finance,France,1/15
+Intesa Sanpaolo,ISP.MI,Généraliste,Finance,Italie,1/15
+Amundi Euro Government Green Bond,ERTH.PA,Obligations,Obligations d'État,Zone euro,7/50
+iShares EUR Corporate Bond ESG SRI,SUA0.DE,Obligations,Obligations d'entreprises,Monde,3/50

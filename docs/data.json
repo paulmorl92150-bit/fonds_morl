@@ -1,0 +1,170 @@
+{
+ "fonds": {
+  "nom": "Morel European Balanced ESG Fund",
+  "capital": 10000000,
+  "lancement": "2026-12-23",
+  "echeance": "2027-09-23",
+  "frais_pct": 0.1,
+  "taux_sans_risque_pct": 2.45,
+  "taux_sans_risque_source": "€STR du 18 décembre 2026",
+  "cible_actions_pct": 80,
+  "bande_actions_pct": [
+   75,
+   85
+  ],
+  "max_ligne_pct": 8,
+  "max_secteur_pct": 30,
+  "alerte_perte_pct": -15,
+  "retenue_dividendes_pct": {
+   "France": 0,
+   "autres": 15
+  },
+  "benchmark": [
+   {
+    "ticker": "MEUD.PA",
+    "nom": "STOXX Europe 600 (ETF Amundi)",
+    "poids": 80
+   },
+   {
+    "ticker": "SYBA.DE",
+    "nom": "Bloomberg Euro Aggregate (ETF State Street)",
+    "poids": 20
+   }
+  ],
+  "benchmark_rebalancement": "mensuel"
+ },
+ "mise_a_jour": "23/12/2026 à 02:28",
+ "messages": [],
+ "lance": false,
+ "controle": [],
+ "composition": [
+  {
+   "ticker": "SU.PA",
+   "nom": "Schneider Electric",
+   "poche": "Transition",
+   "secteur": "Industrie",
+   "pays": "France",
+   "poids": 0.05
+  },
+  {
+   "ticker": "PRY.MI",
+   "nom": "Prysmian",
+   "poche": "Transition",
+   "secteur": "Industrie",
+   "pays": "Italie",
+   "poids": 0.05
+  },
+  {
+   "ticker": "ENR.DE",
+   "nom": "Siemens Energy",
+   "poche": "Transition",
+   "secteur": "Industrie",
+   "pays": "Allemagne",
+   "poids": 0.05
+  },
+  {
+   "ticker": "ASML.AS",
+   "nom": "ASML",
+   "poche": "Transition",
+   "secteur": "Technologie",
+   "pays": "Pays-Bas",
+   "poids": 0.05
+  },
+  {
+   "ticker": "IFX.DE",
+   "nom": "Infineon",
+   "poche": "Transition",
+   "secteur": "Technologie",
+   "pays": "Allemagne",
+   "poids": 0.05
+  },
+  {
+   "ticker": "EOAN.DE",
+   "nom": "E.ON",
+   "poche": "Transition",
+   "secteur": "Utilities",
+   "pays": "Allemagne",
+   "poids": 0.05
+  },
+  {
+   "ticker": "NESTE.HE",
+   "nom": "Neste",
+   "poche": "Transition",
+   "secteur": "Énergie",
+   "pays": "Finlande",
+   "poids": 0.05
+  },
+  {
+   "ticker": "TE.PA",
+   "nom": "Technip Energies",
+   "poche": "Transition",
+   "secteur": "Énergie",
+   "pays": "France",
+   "poids": 0.05
+  },
+  {
+   "ticker": "SAP.DE",
+   "nom": "SAP",
+   "poche": "Généraliste",
+   "secteur": "Technologie",
+   "pays": "Allemagne",
+   "poids": 0.06666666666666667
+  },
+  {
+   "ticker": "SAN.PA",
+   "nom": "Sanofi",
+   "poche": "Généraliste",
+   "secteur": "Santé",
+   "pays": "France",
+   "poids": 0.06666666666666667
+  },
+  {
+   "ticker": "UCB.BR",
+   "nom": "UCB",
+   "poche": "Généraliste",
+   "secteur": "Santé",
+   "pays": "Belgique",
+   "poids": 0.06666666666666667
+  },
+  {
+   "ticker": "ALV.DE",
+   "nom": "Allianz",
+   "poche": "Généraliste",
+   "secteur": "Finance",
+   "pays": "Allemagne",
+   "poids": 0.06666666666666667
+  },
+  {
+   "ticker": "CS.PA",
+   "nom": "AXA",
+   "poche": "Généraliste",
+   "secteur": "Finance",
+   "pays": "France",
+   "poids": 0.06666666666666667
+  },
+  {
+   "ticker": "ISP.MI",
+   "nom": "Intesa Sanpaolo",
+   "poche": "Généraliste",
+   "secteur": "Finance",
+   "pays": "Italie",
+   "poids": 0.06666666666666667
+  },
+  {
+   "ticker": "ERTH.PA",
+   "nom": "Amundi Euro Government Green Bond",
+   "poche": "Obligations",
+   "secteur": "Obligations d'État",
+   "pays": "Zone euro",
+   "poids": 0.14
+  },
+  {
+   "ticker": "SUA0.DE",
+   "nom": "iShares EUR Corporate Bond ESG SRI",
+   "poche": "Obligations",
+   "secteur": "Obligations d'entreprises",
+   "pays": "Monde",
+   "poids": 0.06
+  }
+ ]
+}
