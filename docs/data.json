@@ -33,7 +33,7 @@
   ],
   "benchmark_rebalancement": "mensuel"
  },
- "mise_a_jour": "24/12/2026 à 06:52",
+ "mise_a_jour": "24/12/2026 à 21:12",
  "messages": [],
  "lance": true,
  "controle": [
@@ -41,144 +41,144 @@
    "ticker": "SU.PA",
    "ok": true,
    "devise": "EUR",
-   "date": "2026-12-22",
-   "cours": 231.64999389648438,
+   "date": "2026-12-24",
+   "cours": 235.85000610351562,
    "erreur": null
   },
   {
    "ticker": "PRY.MI",
    "ok": true,
    "devise": "EUR",
-   "date": "2026-12-22",
-   "cours": 103.1500015258789,
+   "date": "2026-12-23",
+   "cours": 105.05000305175781,
    "erreur": null
   },
   {
    "ticker": "ENR.DE",
    "ok": true,
    "devise": "EUR",
-   "date": "2026-12-22",
-   "cours": 132.6999969482422,
+   "date": "2026-12-23",
+   "cours": 136.83999633789062,
    "erreur": null
   },
   {
    "ticker": "ASML.AS",
    "ok": true,
    "devise": "EUR",
-   "date": "2026-12-22",
-   "cours": 1254.0,
+   "date": "2026-12-24",
+   "cours": 1271.800048828125,
    "erreur": null
   },
   {
    "ticker": "IFX.DE",
    "ok": true,
    "devise": "EUR",
-   "date": "2026-12-22",
-   "cours": 48.67499923706055,
+   "date": "2026-12-23",
+   "cours": 49.220001220703125,
    "erreur": null
   },
   {
    "ticker": "EOAN.DE",
    "ok": true,
    "devise": "EUR",
-   "date": "2026-12-22",
-   "cours": 19.059999465942383,
+   "date": "2026-12-23",
+   "cours": 19.209999084472656,
    "erreur": null
   },
   {
    "ticker": "NESTE.HE",
    "ok": true,
    "devise": "EUR",
-   "date": "2026-12-22",
-   "cours": 22.1200008392334,
+   "date": "2026-12-23",
+   "cours": 21.920000076293945,
    "erreur": null
   },
   {
    "ticker": "TE.PA",
    "ok": true,
    "devise": "EUR",
-   "date": "2026-12-22",
-   "cours": 35.880001068115234,
+   "date": "2026-12-24",
+   "cours": 36.2400016784668,
    "erreur": null
   },
   {
    "ticker": "SAP.DE",
    "ok": true,
    "devise": "EUR",
-   "date": "2026-12-22",
-   "cours": 187.47999572753906,
+   "date": "2026-12-23",
+   "cours": 189.72000122070312,
    "erreur": null
   },
   {
    "ticker": "SAN.PA",
    "ok": true,
    "devise": "EUR",
-   "date": "2026-12-22",
-   "cours": 99.30000305175781,
+   "date": "2026-12-24",
+   "cours": 100.80000305175781,
    "erreur": null
   },
   {
    "ticker": "UCB.BR",
    "ok": true,
    "devise": "EUR",
-   "date": "2026-12-22",
-   "cours": 293.79998779296875,
+   "date": "2026-12-24",
+   "cours": 299.0,
    "erreur": null
   },
   {
    "ticker": "ALV.DE",
    "ok": true,
    "devise": "EUR",
-   "date": "2026-12-22",
-   "cours": 475.1000061035156,
+   "date": "2026-12-23",
+   "cours": 482.6000061035156,
    "erreur": null
   },
   {
    "ticker": "CS.PA",
    "ok": true,
    "devise": "EUR",
-   "date": "2026-12-22",
-   "cours": 48.040000915527344,
+   "date": "2026-12-24",
+   "cours": 48.72999954223633,
    "erreur": null
   },
   {
    "ticker": "ISP.MI",
    "ok": true,
    "devise": "EUR",
-   "date": "2026-12-22",
-   "cours": 5.704999923706055,
+   "date": "2026-12-23",
+   "cours": 5.784999847412109,
    "erreur": null
   },
   {
    "ticker": "ERTH.PA",
    "ok": true,
    "devise": "EUR",
-   "date": "2026-12-22",
-   "cours": 7.232999801635742,
+   "date": "2026-12-24",
+   "cours": 7.214000225067139,
    "erreur": null
   },
   {
    "ticker": "SUA0.DE",
    "ok": true,
    "devise": "EUR",
-   "date": "2026-12-22",
-   "cours": 5.398399829864502,
+   "date": "2026-12-23",
+   "cours": 5.396599769592285,
    "erreur": null
   },
   {
    "ticker": "MEUD.PA",
    "ok": true,
    "devise": "EUR",
-   "date": "2026-12-22",
-   "cours": 321.8500061035156,
+   "date": "2026-12-24",
+   "cours": 326.70001220703125,
    "erreur": null
   },
   {
    "ticker": "SYBA.DE",
    "ok": true,
    "devise": "EUR",
-   "date": "2026-12-22",
-   "cours": 53.32400131225586,
+   "date": "2026-12-23",
+   "cours": 53.209999084472656,
    "erreur": null
   }
  ],
@@ -312,23 +312,29 @@
    "poids": 0.06
   }
  ],
- "date_nav": "2026-12-23",
- "nav": 9990011.54,
+ "date_nav": "2026-12-24",
+ "nav": 9994746.77,
  "cash": 1560.72,
  "dividendes": 0.0,
- "perf": -0.0009988460000001087,
- "perf_jour": null,
- "perf_benchmark": 0.0,
+ "perf": -0.0005253230000000775,
+ "perf_jour": 0.0004739964494575588,
+ "perf_benchmark": 0.003319502074688785,
  "historique": [
   {
    "date": "2026-12-23",
    "fonds": 99.9001,
    "bench": 100.0,
    "dd": 0.0
+  },
+  {
+   "date": "2026-12-24",
+   "fonds": 99.9475,
+   "bench": 100.332,
+   "dd": 0.0
   }
  ],
  "risque": {
-  "seances": 0,
+  "seances": 1,
   "minimum": 20,
   "drawdown": 0.0,
   "drawdown_max": 0.0,
@@ -348,10 +354,10 @@
    "cible": 0.05,
    "quantite": 2117.0,
    "cours": 235.85,
-   "date_cours": "2026-12-23",
+   "date_cours": "2026-12-24",
    "prix_achat": 235.85,
    "valeur": 499294.45,
-   "poids": 0.04997936669050135,
+   "poids": 0.04995568787181989,
    "perf": 0.0
   },
   {
@@ -366,7 +372,7 @@
    "date_cours": "2026-12-23",
    "prix_achat": 105.05,
    "valeur": 499407.7,
-   "poids": 0.04999070301374247,
+   "poids": 0.049967018824229804,
    "perf": 0.0
   },
   {
@@ -381,7 +387,7 @@
    "date_cours": "2026-12-23",
    "prix_achat": 136.84,
    "valeur": 499466.0,
-   "poids": 0.049996538842837016,
+   "poids": 0.049972851888472614,
    "perf": 0.0
   },
   {
@@ -392,12 +398,12 @@
    "pays": "Pays-Bas",
    "cible": 0.05,
    "quantite": 395.0,
-   "cours": 1262.2,
-   "date_cours": "2026-12-23",
+   "cours": 1271.8,
+   "date_cours": "2026-12-24",
    "prix_achat": 1262.2,
-   "valeur": 498569.0,
-   "poids": 0.049906749156768244,
-   "perf": 0.0
+   "valeur": 502361.0,
+   "poids": 0.05026250404941475,
+   "perf": 0.007605767707177913
   },
   {
    "ticker": "IFX.DE",
@@ -411,7 +417,7 @@
    "date_cours": "2026-12-23",
    "prix_achat": 49.22,
    "valeur": 499484.56,
-   "poids": 0.04999839669854876,
+   "poids": 0.04997470886398456,
    "perf": 0.0
   },
   {
@@ -426,7 +432,7 @@
    "date_cours": "2026-12-23",
    "prix_achat": 19.21,
    "valeur": 499498.42000000004,
-   "poids": 0.04999978408433351,
+   "poids": 0.04997609559246493,
    "perf": 0.0
   },
   {
@@ -441,7 +447,7 @@
    "date_cours": "2026-12-23",
    "prix_achat": 21.92,
    "valeur": 499491.04000000004,
-   "poids": 0.049999045346448126,
+   "poids": 0.04997535720457278,
    "perf": 0.0
   },
   {
@@ -452,12 +458,12 @@
    "pays": "France",
    "cible": 0.05,
    "quantite": 13684.0,
-   "cours": 36.5,
-   "date_cours": "2026-12-23",
+   "cours": 36.24,
+   "date_cours": "2026-12-24",
    "prix_achat": 36.5,
-   "valeur": 499466.0,
-   "poids": 0.049996538842837016,
-   "perf": 0.0
+   "valeur": 495908.16000000003,
+   "poids": 0.04961688088871911,
+   "perf": -0.007123287671232825
   },
   {
    "ticker": "SAP.DE",
@@ -471,7 +477,7 @@
    "date_cours": "2026-12-23",
    "prix_achat": 189.72,
    "valeur": 665917.2,
-   "poids": 0.0666583013776979,
+   "poids": 0.0666267205487188,
    "perf": 0.0
   },
   {
@@ -482,12 +488,12 @@
    "pays": "France",
    "cible": 0.06666666666666667,
    "quantite": 6616.0,
-   "cours": 100.66,
-   "date_cours": "2026-12-23",
+   "cours": 100.8,
+   "date_cours": "2026-12-24",
    "prix_achat": 100.66,
-   "valeur": 665966.5599999999,
-   "poids": 0.0666632423129313,
-   "perf": 0.0
+   "valeur": 666892.7999999999,
+   "poids": 0.06672433182616791,
+   "perf": 0.0013908205841446364
   },
   {
    "ticker": "UCB.BR",
@@ -497,12 +503,12 @@
    "pays": "Belgique",
    "cible": 0.06666666666666667,
    "quantite": 2228.0,
-   "cours": 298.9,
-   "date_cours": "2026-12-23",
+   "cours": 299.0,
+   "date_cours": "2026-12-24",
    "prix_achat": 298.9,
-   "valeur": 665949.2,
-   "poids": 0.06666150457720092,
-   "perf": 0.0
+   "valeur": 666172.0,
+   "poids": 0.06665221394098413,
+   "perf": 0.00033456005352960894
   },
   {
    "ticker": "ALV.DE",
@@ -516,7 +522,7 @@
    "date_cours": "2026-12-23",
    "prix_achat": 482.6,
    "valeur": 665988.0,
-   "poids": 0.06666538845659832,
+   "poids": 0.06663380426996052,
    "perf": 0.0
   },
   {
@@ -527,12 +533,12 @@
    "pays": "France",
    "cible": 0.06666666666666667,
    "quantite": 13731.0,
-   "cours": 48.5,
-   "date_cours": "2026-12-23",
+   "cours": 48.73,
+   "date_cours": "2026-12-24",
    "prix_achat": 48.5,
-   "valeur": 665953.5,
-   "poids": 0.06666193500713415,
-   "perf": 0.0
+   "valeur": 669111.63,
+   "poids": 0.06694633144767509,
+   "perf": 0.004742268041237008
   },
   {
    "ticker": "ISP.MI",
@@ -546,7 +552,7 @@
    "date_cours": "2026-12-23",
    "prix_achat": 5.785,
    "valeur": 665998.125,
-   "poids": 0.06666640196894108,
+   "poids": 0.06663481730212961,
    "perf": 0.0
   },
   {
@@ -557,12 +563,12 @@
    "pays": "Zone euro",
    "cible": 0.14,
    "quantite": 193900.0,
-   "cours": 7.213,
-   "date_cours": "2026-12-23",
+   "cours": 7.214,
+   "date_cours": "2026-12-24",
    "prix_achat": 7.213,
-   "valeur": 1398600.7,
-   "poids": 0.13999990834845422,
-   "perf": 0.0
+   "valeur": 1398794.6,
+   "poids": 0.13995298051958552,
+   "perf": 0.00013863856925011575
   },
   {
    "ticker": "SUA0.DE",
@@ -576,7 +582,7 @@
    "date_cours": "2026-12-23",
    "prix_achat": 5.3966,
    "valeur": 599400.3620000001,
-   "poids": 0.059999966926965145,
+   "poids": 0.05997154062963819,
    "perf": 0.0
   }
  ],
