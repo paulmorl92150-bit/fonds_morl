@@ -33,7 +33,7 @@
   ],
   "benchmark_rebalancement": "mensuel"
  },
- "mise_a_jour": "23/12/2026 à 21:13",
+ "mise_a_jour": "24/12/2026 à 06:52",
  "messages": [],
  "lance": true,
  "controle": [
@@ -41,144 +41,144 @@
    "ticker": "SU.PA",
    "ok": true,
    "devise": "EUR",
-   "date": "2026-12-23",
-   "cours": 235.85000610351562,
+   "date": "2026-12-22",
+   "cours": 231.64999389648438,
    "erreur": null
   },
   {
    "ticker": "PRY.MI",
    "ok": true,
    "devise": "EUR",
-   "date": "2026-12-23",
-   "cours": 105.05000305175781,
+   "date": "2026-12-22",
+   "cours": 103.1500015258789,
    "erreur": null
   },
   {
    "ticker": "ENR.DE",
    "ok": true,
    "devise": "EUR",
-   "date": "2026-12-23",
-   "cours": 136.83999633789062,
+   "date": "2026-12-22",
+   "cours": 132.6999969482422,
    "erreur": null
   },
   {
    "ticker": "ASML.AS",
    "ok": true,
    "devise": "EUR",
-   "date": "2026-12-23",
-   "cours": 1262.199951171875,
+   "date": "2026-12-22",
+   "cours": 1254.0,
    "erreur": null
   },
   {
    "ticker": "IFX.DE",
    "ok": true,
    "devise": "EUR",
-   "date": "2026-12-23",
-   "cours": 49.220001220703125,
+   "date": "2026-12-22",
+   "cours": 48.67499923706055,
    "erreur": null
   },
   {
    "ticker": "EOAN.DE",
    "ok": true,
    "devise": "EUR",
-   "date": "2026-12-23",
-   "cours": 19.209999084472656,
+   "date": "2026-12-22",
+   "cours": 19.059999465942383,
    "erreur": null
   },
   {
    "ticker": "NESTE.HE",
    "ok": true,
    "devise": "EUR",
-   "date": "2026-12-23",
-   "cours": 21.920000076293945,
+   "date": "2026-12-22",
+   "cours": 22.1200008392334,
    "erreur": null
   },
   {
    "ticker": "TE.PA",
    "ok": true,
    "devise": "EUR",
-   "date": "2026-12-23",
-   "cours": 36.5,
+   "date": "2026-12-22",
+   "cours": 35.880001068115234,
    "erreur": null
   },
   {
    "ticker": "SAP.DE",
    "ok": true,
    "devise": "EUR",
-   "date": "2026-12-23",
-   "cours": 189.72000122070312,
+   "date": "2026-12-22",
+   "cours": 187.47999572753906,
    "erreur": null
   },
   {
    "ticker": "SAN.PA",
    "ok": true,
    "devise": "EUR",
-   "date": "2026-12-23",
-   "cours": 100.66000366210938,
+   "date": "2026-12-22",
+   "cours": 99.30000305175781,
    "erreur": null
   },
   {
    "ticker": "UCB.BR",
    "ok": true,
    "devise": "EUR",
-   "date": "2026-12-23",
-   "cours": 298.8999938964844,
+   "date": "2026-12-22",
+   "cours": 293.79998779296875,
    "erreur": null
   },
   {
    "ticker": "ALV.DE",
    "ok": true,
    "devise": "EUR",
-   "date": "2026-12-23",
-   "cours": 482.6000061035156,
+   "date": "2026-12-22",
+   "cours": 475.1000061035156,
    "erreur": null
   },
   {
    "ticker": "CS.PA",
    "ok": true,
    "devise": "EUR",
-   "date": "2026-12-23",
-   "cours": 48.5,
+   "date": "2026-12-22",
+   "cours": 48.040000915527344,
    "erreur": null
   },
   {
    "ticker": "ISP.MI",
    "ok": true,
    "devise": "EUR",
-   "date": "2026-12-23",
-   "cours": 5.784999847412109,
+   "date": "2026-12-22",
+   "cours": 5.704999923706055,
    "erreur": null
   },
   {
    "ticker": "ERTH.PA",
    "ok": true,
    "devise": "EUR",
-   "date": "2026-12-23",
-   "cours": 7.2129998207092285,
+   "date": "2026-12-22",
+   "cours": 7.232999801635742,
    "erreur": null
   },
   {
    "ticker": "SUA0.DE",
    "ok": true,
    "devise": "EUR",
-   "date": "2026-12-23",
-   "cours": 5.396599769592285,
+   "date": "2026-12-22",
+   "cours": 5.398399829864502,
    "erreur": null
   },
   {
    "ticker": "MEUD.PA",
    "ok": true,
    "devise": "EUR",
-   "date": "2026-12-23",
-   "cours": 325.3500061035156,
+   "date": "2026-12-22",
+   "cours": 321.8500061035156,
    "erreur": null
   },
   {
    "ticker": "SYBA.DE",
    "ok": true,
    "devise": "EUR",
-   "date": "2026-12-23",
-   "cours": 53.209999084472656,
+   "date": "2026-12-22",
+   "cours": 53.32400131225586,
    "erreur": null
   }
  ],
